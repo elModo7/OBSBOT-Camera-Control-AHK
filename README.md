@@ -3,7 +3,11 @@
 Control OBSBOT webcams (tested on **Tiny 2 Lite**) from AutoHotkey over **OSC**.  
 This repo provides an `OBSBOTController` class that talks directly to the camera via UDP/OSC using a **custom build of `OSC2AHK`** that supports sending **more than two parameters**.
 
-> The dll is compatible with other languages such as C++, C#, Python...  
+> The dll is compatible with other languages such as C++, C#, Python...
+
+Usage example as "security camera":
+![LibreDeck](https://github.com/user-attachments/assets/ce5c4047-0527-4916-98cb-c6783943e513)
+
 
 ## Features
 
