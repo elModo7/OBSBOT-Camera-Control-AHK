@@ -6,6 +6,7 @@ This repo provides an `OBSBOTController` class that talks directly to the camera
 > The dll is compatible with other languages such as C++, C#, Python...
 
 Usage example as "security camera":
+
 ![LibreDeck](https://github.com/user-attachments/assets/ce5c4047-0527-4916-98cb-c6783943e513)
 
 
