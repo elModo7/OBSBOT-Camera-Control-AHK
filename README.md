@@ -9,45 +9,6 @@ Usage example as "security camera":
 
 ![LibreDeck](https://github.com/user-attachments/assets/ce5c4047-0527-4916-98cb-c6783943e513)
 
-
-## Features
-
-- Start/stop PC recording
-- Snap a photo to PC
-- Wake / Sleep
-- Reset gimbal
-- Zoom (0–100)
-- Field of View presets (e.g., 86° / 78° / 65°)
-- Mirror toggle
-- AI tracking controls (mode, lock)
-- AI “composition” mode (Headroom / Standard / Motion)
-- Direct gimbal control: **speed, pan, pitch** (uses multi-param OSC — requires the custom DLL)
-
----
-
-## Requirements
-
-- **Windows (64-bit)**
-- **AutoHotkey v1.1+ 64-bit**
-- **Custom DLL:** `OSC2AHKv1.2.dll` (modified `OSC2AHK` that adds a multi-param sender)
-  - Functions used:
-    - `sendOscMessageInt` — send one integer argument
-    - `sendOscMessageInts` — send multiple integer arguments (non-standard; added by the custom build)
-
-> Place `OSC2AHKv1.2.dll` next to your script or somewhere on your system `PATH`.
-
----
-
-## Installation
-
-1. Clone or download this repository.
-2. Copy `OBSBOTController.ahk` into your project or include it.
-3. Ensure `OSC2AHKv1.2.dll` is available to the script (same folder is easiest).
-4. Make sure your OBSBOT Tiny 2 Lite is on the same network, with OBSBOT control service running and OSC function enabled.
-5. Make sure that you know its **IP** and **OSC/UDP port** and that firewall is not blocking the connection.
-
----
-
 ## Quick Start
 
 ```autohotkey
@@ -86,6 +47,44 @@ cam.TakePhoto()
 cam.Sleep()
 ExitApp
 ```
+
+---
+
+## Features
+
+- Start/stop PC recording
+- Snap a photo to PC
+- Wake / Sleep
+- Reset gimbal
+- Zoom (0–100)
+- Field of View presets (e.g., 86° / 78° / 65°)
+- Mirror toggle
+- AI tracking controls (mode, lock)
+- AI “composition” mode (Headroom / Standard / Motion)
+- Direct gimbal control: **speed, pan, pitch** (uses multi-param OSC — requires the custom DLL)
+
+---
+
+## Requirements
+
+- **Windows (64-bit)**
+- **AutoHotkey v1.1+ 64-bit**
+- **Custom DLL:** `OSC2AHKv1.2.dll` (modified `OSC2AHK` that adds a multi-param sender)
+  - Functions used:
+    - `sendOscMessageInt` — send one integer argument
+    - `sendOscMessageInts` — send multiple integer arguments (non-standard; added by the custom build)
+
+> Place `OSC2AHKv1.2.dll` next to your script or somewhere on your system `PATH`.
+
+---
+
+## Installation
+
+1. Clone or download this repository.
+2. Copy `OBSBOTController.ahk` into your project or include it.
+3. Ensure `OSC2AHKv1.2.dll` is available to the script (same folder is easiest).
+4. Make sure your OBSBOT Tiny 2 Lite is on the same network, with OBSBOT control service running and OSC function enabled.
+5. Make sure that you know its **IP** and **OSC/UDP port** and that firewall is not blocking the connection.
 
 ---
 
